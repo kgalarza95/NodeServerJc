@@ -1,0 +1,12 @@
+npm init -y
+npm install express
+node serve.js
+
+Thunder Client
+
+mt101 
+mt103 las empresas utilizan cash o FCM para generar este movimiento
+mt940
+
+
+multirecaudos
